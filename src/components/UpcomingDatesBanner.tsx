@@ -11,22 +11,28 @@ const dates: {
   image?: { src: string; alt: string };
 }[] = [
   {
-    date: "Wed, Nov 25",
-    lines: ["6:30 pm \u00b7 \u201cPie and Praise\u201d Thanksgiving Service"],
-    note: "You are also invited to stay for pie and fellowship after the service. Location: at the church.",
-    image: {
-      src: "/pie-and-praise.jpg",
-      alt: "Announcement for the Pie and Praise Thanksgiving Service, Wednesday, November 25 at 6:30 pm at the church",
-    },
+    date: "Wed, Dec 2",
+    lines: [
+      "10:30 am \u00b7 Laurel Lake Nursing Home Ministry",
+      "Song Book #3",
+    ],
   },
   {
-    date: "Sun, Nov 29",
+    date: "Wed, Dec 2",
+    lines: ["6:30 pm \u00b7 Prayer and Bible Study"],
+    note: "Location: Email pjmarkavage@gmail.com for this week's location.",
+  },
+  {
+    date: "Sun, Dec 6",
     lines: [
       "10:00 am \u00b7 Sunday School",
       "11:00 am \u00b7 Morning Worship",
-      "Around 12:15 pm \u00b7 Light Luncheon",
-      "Around 12:45 pm \u00b7 Afternoon Service",
+      "Around 12:15 pm \u00b7 Christmas Dinner",
     ],
+  },
+  {
+    date: "Wed, Dec 23",
+    lines: ["Christmas Candlelight Service"],
   },
 ];
 
