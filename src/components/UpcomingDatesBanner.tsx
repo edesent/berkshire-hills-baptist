@@ -71,7 +71,7 @@ export default function UpcomingDatesBanner() {
 
         <ul className="mt-8 space-y-9">
           {dates.map((item) => (
-            <li key={item.date}>
+            <li key={`${item.date}-${item.lines[0]}`}>
               <p className="caps text-[0.78rem] font-semibold text-gold-light">
                 {item.date}
               </p>
