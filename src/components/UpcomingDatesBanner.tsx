@@ -32,7 +32,7 @@ const dates: {
   },
   {
     date: "Wed, Dec 23",
-    lines: ["Christmas Candlelight Service"],
+    lines: ["6:30 pm \u00b7 Christmas Candlelight Service"],
   },
 ];
 
