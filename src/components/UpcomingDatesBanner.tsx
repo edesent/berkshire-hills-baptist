@@ -24,7 +24,8 @@ const dates: {
     lines: [
       "10:00 am \u00b7 Sunday School",
       "11:00 am \u00b7 Morning Worship",
-      "Around 12:45 pm \u00b7 Light Luncheon",
+      "Around 12:15 pm \u00b7 Light Luncheon",
+      "Around 12:45 pm \u00b7 Afternoon Service",
     ],
   },
   {
