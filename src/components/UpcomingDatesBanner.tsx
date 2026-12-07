@@ -11,23 +11,20 @@ const dates: {
   image?: { src: string; alt: string };
 }[] = [
   {
-    date: "Wed, Dec 2",
-    lines: [
-      "10:30 am \u00b7 Laurel Lake Nursing Home Ministry",
-      "Song Book #3",
-    ],
+    date: "Wed, Dec 9",
+    lines: ["10:30 am \u00b7 Mt Carmel Care"],
   },
   {
-    date: "Wed, Dec 2",
+    date: "Wed, Dec 9",
     lines: ["6:30 pm \u00b7 Prayer and Bible Study"],
     note: "Location: Email pjmarkavage@gmail.com for this week's location.",
   },
   {
-    date: "Sun, Dec 6",
+    date: "Sun, Dec 13",
     lines: [
       "10:00 am \u00b7 Sunday School",
       "11:00 am \u00b7 Morning Worship",
-      "Around 12:15 pm \u00b7 Christmas Dinner",
+      "Around 12:45 pm \u00b7 Light Luncheon",
     ],
   },
   {
