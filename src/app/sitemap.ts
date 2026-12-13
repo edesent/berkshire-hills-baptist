@@ -5,6 +5,7 @@ import { canonical } from "@/lib/site";
 const routes = [
   "/",
   "/who-we-are",
+  "/church-life",
   "/our-pastor",
   "/history",
   "/beliefs",
