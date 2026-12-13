@@ -8,6 +8,7 @@ const columns = [
     heading: "Our Church",
     links: [
       { href: "/who-we-are", label: "About" },
+      { href: "/church-life", label: "Church Life" },
       { href: "/our-pastor", label: "Our Pastor" },
       { href: "/history", label: "Our History" },
       { href: "/beliefs", label: "Doctrine" },
