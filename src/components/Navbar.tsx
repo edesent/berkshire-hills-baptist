@@ -97,7 +97,7 @@ export default function Navbar() {
                 <span
                   className={`absolute bottom-1 left-1/2 h-px -translate-x-1/2 transition-all ${
                     isActive(link.href)
-                      ? "w-[calc(100%-1.5rem)] bg-gold"
+                      ? "w-[calc(100%-0.75rem)] 2xl:w-[calc(100%-1.5rem)] bg-gold"
                       : "w-0 bg-transparent"
                   }`}
                   aria-hidden="true"
