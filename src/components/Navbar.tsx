@@ -87,7 +87,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`focus-ring caps relative whitespace-nowrap rounded-sm px-3 py-2 text-[0.78rem] font-semibold transition ${
+                className={`focus-ring caps relative whitespace-nowrap rounded-sm px-1.5 py-2 text-[0.72rem] font-semibold transition 2xl:px-3 2xl:text-[0.78rem] ${
                   isActive(link.href)
                     ? "text-oak-dark"
                     : "text-ink-soft hover:text-oak"
