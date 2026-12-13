@@ -13,6 +13,7 @@ const links = [
   { href: "/grow", label: "Growth" },
   { href: "/resources", label: "Resources" },
   { href: "/sermons", label: "Sermons" },
+  { href: "/church-life", label: "Church Life" },
 ];
 
 export default function Navbar() {
