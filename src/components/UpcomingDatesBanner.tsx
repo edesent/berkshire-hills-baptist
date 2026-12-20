@@ -20,7 +20,7 @@ const dates: {
       "10:00 am \u00b7 Sunday School",
       "11:00 am \u00b7 Christmas Worship Service",
       "Around 12:15 pm \u00b7 Light Luncheon",
-      "Afternoon Service \u00b7 Singing Christmas Carols",
+      "Afternoon Service",
     ],
   },
   {
