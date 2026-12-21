@@ -12,7 +12,11 @@ const dates: {
 }[] = [
   {
     date: "Wed, Dec 23",
-    lines: ["6:30 pm \u00b7 Christmas Candlelight Service", "All Welcome"],
+    lines: [
+      "6:30 pm \u00b7 Christmas Candlelight Service",
+      "Location: Berkshire Hills Baptist Church, 190 Pleasant St. Lee, MA 01238",
+      "All Welcome",
+    ],
   },
   {
     date: "Sun, Dec 27",
