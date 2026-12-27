@@ -22,6 +22,7 @@ const dates: {
       "11:00 am \u00b7 Morning Worship",
       "Around 12:15 pm \u00b7 Light Luncheon & New Year's Special Movie",
     ],
+    badge: "Happy New Year!",
   },
 ];
 
