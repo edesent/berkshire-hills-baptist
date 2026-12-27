@@ -11,23 +11,6 @@ const dates: {
   image?: { src: string; alt: string };
 }[] = [
   {
-    date: "Wed, Dec 23",
-    lines: [
-      "6:30 pm \u00b7 Christmas Candlelight Service",
-      "Location: Berkshire Hills Baptist Church, 190 Pleasant St. Lee, MA 01238",
-      "All Welcome",
-    ],
-  },
-  {
-    date: "Sun, Dec 27",
-    lines: [
-      "10:00 am \u00b7 Sunday School",
-      "11:00 am \u00b7 Christmas Worship Service",
-      "Around 12:15 pm \u00b7 Light Luncheon",
-      "Afternoon Service",
-    ],
-  },
-  {
     date: "Wed, Dec 30",
     lines: ["6:30 pm \u00b7 Prayer and Bible Study"],
     note: "Location: Email pjmarkavage@gmail.com for this week's location.",
